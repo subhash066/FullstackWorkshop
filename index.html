@@ -1,145 +1,202 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SKILL UP - Learning Platform</title>
     <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
-    <!-- Header -->
+    <!-- Header and Navigation -->
     <header>
-        <h1>SKILL <span>UP.</span></h1>
-        <p>Learn Today, Lead Tomorrow</p>
+        <nav class="navbar">
+            <h2 class="logo">SKILL<span>UP.</span></h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
     </header>
-
-    <!-- Navigation -->
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#courses">Courses</a>
-        <a href="#resources">Resources</a>
-        <a href="#media">Media</a>
-        <a href="#about">About</a>
-    </nav>
 
     <main>
 
         <!-- Hero Section -->
-        <section id="home" class="hero">
+        <section class="hero" id="home">
             <div class="hero-text">
-                <h2>Unlock Your Potential with <span>SKILL UP</span></h2>
-                <p>Discover new skills, explore technology and build a better future through learning.</p>
-                <a href="#courses" class="btn">Explore Courses →</a>
+                <p class="tag">YOUR LEARNING JOURNEY STARTS HERE</p>
+                <h1>Learn New Skills.<br>Build Your <span>Future.</span></h1>
+                <p>Explore useful courses, educational resources and learning materials to improve your knowledge.</p>
+                <a href="#courses" class="btn">Explore Courses</a>
             </div>
-
-            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700"
-                 alt="Students learning together">
+            <img src="image1.png" alt="Students learning together">
         </section>
 
-        <!-- Courses -->
-        <section id="courses">
-            <h2>Explore Our Courses</h2>
-            <p class="subtitle">Choose a subject and start learning something new.</p>
-
-            <div class="cards">
-
-                <article>
-                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
-                         alt="Programming on a computer">
-                    <h3>Programming</h3>
-                    <p>Learn Python, Java, HTML and CSS from the basics.</p>
-                    <a href="https://www.w3schools.com/">Learn More →</a>
-                </article>
-
-                <article>
-                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500"
-                         alt="Artificial intelligence technology">
-                    <h3>Artificial Intelligence</h3>
-                    <p>Explore AI, machine learning and future technology.</p>
-                    <a href="https://www.geeksforgeeks.org/">Learn More →</a>
-                </article>
-
-                <article>
-                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=500"
-                         alt="Books and study materials">
-                    <h3>Study Skills</h3>
-                    <p>Improve your productivity and develop better habits.</p>
-                    <a href="https://www.coursera.org/">Learn More →</a>
-                </article>
-
+        <!-- Courses Section -->
+        <section class="section" id="courses">
+            <div class="heading">
+                <p class="tag">START LEARNING</p>
+                <h2>Explore Our Courses</h2>
+                <p>Choose a course and start developing new skills.</p>
             </div>
-        </section>
 
-        <!-- Resources -->
-        <section id="resources">
-            <h2>Learning Resources</h2>
-            <p class="subtitle">Useful websites to improve your knowledge.</p>
+            <div class="course-container">
 
-            <div class="resources">
-                <article>
-                    <h3>Useful Websites</h3>
-                    <ul>
-                        <li><a href="https://www.w3schools.com/">W3Schools</a></li>
-                        <li><a href="https://www.python.org/">Python</a></li>
-                        <li><a href="https://www.geeksforgeeks.org/">GeeksforGeeks</a></li>
-                        <li><a href="https://www.coursera.org/">Coursera</a></li>
-                    </ul>
+                <article class="course-card">
+                    <a href="https://www.youtube.com/watch?v=UrsmFxEIp5k&t=13445s" target="_blank">
+                        <img src="https://img.youtube.com/vi/UrsmFxEIp5k/hqdefault.jpg" alt="Python course">
+                    </a>
+                    <div class="course-info">
+                        <span class="category">Programming</span>
+                        <h3>Python for Beginners</h3>
+                        <p>Learn Python programming from the basics.</p>
+                        <a class="course-link" href="https://www.youtube.com/watch?v=UrsmFxEIp5k&t=13445s" target="_blank">Start Learning →</a>
+                    </div>
                 </article>
 
-                <aside>
-                    <h3>💡 Daily Learning Tip</h3>
-                    <p>Spend at least 30 minutes learning something new every day. Consistency is the key to success!</p>
-                </aside>
+                <article class="course-card">
+                    <a href="https://www.youtube.com/watch?v=HVjjoMvutj4" target="_blank">
+                        <img src="https://img.youtube.com/vi/HVjjoMvutj4/hqdefault.jpg" alt="Web development course">
+                    </a>
+                    <div class="course-info">
+                        <span class="category">Web Development</span>
+                        <h3>Full Stack Development</h3>
+                        <p>Understand how modern websites are developed.</p>
+                        <a class="course-link" href="https://www.youtube.com/watch?v=HVjjoMvutj4" target="_blank">Start Learning →</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <a href="https://www.youtube.com/watch?v=UmnCZ7-9yDY&t=444s" target="_blank">
+                        <img src="https://img.youtube.com/vi/UmnCZ7-9yDY/hqdefault.jpg" alt="Java course">
+                    </a>
+                    <div class="course-info">
+                        <span class="category">Programming</span>
+                        <h3>Java Programming</h3>
+                        <p>Build your programming foundation with Java.</p>
+                        <a class="course-link" href="https://www.youtube.com/watch?v=UmnCZ7-9yDY&t=444s" target="_blank">Start Learning →</a>
+                    </div>
+                </article>
+
             </div>
         </section>
 
-        <!-- Featured Image -->
-        <section class="featured">
-            <h2>Knowledge is Power</h2>
+        <!-- Learning Resources -->
+        <section class="section" id="resources">
+            <div class="heading">
+                <p class="tag">LEARNING MATERIALS</p>
+                <h2>Useful Learning Resources</h2>
+                <p>Explore websites that help you learn and practise.</p>
+            </div>
+
+            <div class="resource-container">
+                <article class="resource-card">
+                    <h3>W3Schools</h3>
+                    <p>Learn HTML, CSS, JavaScript and other technologies.</p>
+                    <a href="https://www.w3schools.com/" target="_blank">Visit Website →</a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Python.org</h3>
+                    <p>Explore Python tutorials and official documentation.</p>
+                    <a href="https://www.python.org/" target="_blank">Visit Website →</a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>GeeksforGeeks</h3>
+                    <p>Improve programming and computer science knowledge.</p>
+                    <a href="https://www.geeksforgeeks.org/" target="_blank">Visit Website →</a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Coursera</h3>
+                    <p>Discover online courses from different universities.</p>
+                    <a href="https://www.coursera.org/" target="_blank">Visit Website →</a>
+                </article>
+            </div>
+
+            <aside class="tip">
+                <h3>💡 Daily Learning Tip</h3>
+                <p>Spend at least 30 minutes every day learning something new. Consistency creates progress!</p>
+            </aside>
+        </section>
+
+        <!-- Featured Section -->
+        <section class="featured section">
             <figure>
-                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=700"
-                     alt="A collection of books">
-                <figcaption>Every page you read brings you one step closer to success.</figcaption>
+                <img src="image2.jpeg" alt="Learning and educational materials">
+                <figcaption>Practice makes learning better.</figcaption>
             </figure>
-        </section>
 
-        <!-- Media -->
-        <section id="media">
-            <h2>Learning Media</h2>
-            <p class="subtitle">Learn through videos and audio.</p>
-
-            <div class="media-box">
-                <div>
-                    <h3>Watch Video</h3>
-                    <video controls>
-                        <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
-                    </video>
-                </div>
-
-                <div>
-                    <h3>Listen to Audio</h3>
-                    <audio controls>
-                        <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
-                    </audio>
-                </div>
+            <div>
+                <p class="tag">KEEP IMPROVING</p>
+                <h2>Knowledge is Your Greatest Investment</h2>
+                <p>Learning is a continuous process. Explore new ideas, practise your skills and keep moving forward.</p>
             </div>
         </section>
 
-        <!-- About -->
-        <section id="about" class="about">
-            <h2>About SKILL UP</h2>
-            <p>SKILL UP is a student learning platform designed to help learners
-               develop new skills, explore technology and achieve their goals.</p>
+        <!-- Educational Media -->
+        <section class="section media-section" id="media">
+            <div class="heading">
+                <p class="tag">WATCH & LISTEN</p>
+                <h2>Educational Media</h2>
+                <p>Explore science through short video and audio lessons.</p>
+            </div>
+
+            <div class="media-container">
+                <article class="media-card">
+                    <p class="media-label">VIDEO LESSON · 15 SECONDS</p>
+                    <h3>Daily Routine</h3>
+                    <video id="eduVideo" controls>
+                        <source src="video.mp4" type="video/webm">
+                        Your browser does not support video.
+                    </video>
+                    <p>Watch a short demonstration of a timer circuit based on capacitors.</p>
+                </article>
+
+                <article class="media-card">
+                    <p class="media-label">AUDIO LESSON · 10 SECONDS</p>
+                    <h3>The Sound of the Big Bang</h3>
+                    <div class="audio-icon">🎧</div>
+                    <audio controls>
+                        <source src="bigbang.wav">
+                        Your browser does not support audio.
+                    </audio>
+                    <p>Listen to a scientific sound simulation based on the Big Bang.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+            <p class="tag">ABOUT OUR PLATFORM</p>
+            <h2>Welcome to SKILL UP</h2>
+            <p>SKILL UP is a student learning resource platform designed to make learning simple and accessible. It provides courses, useful resources, videos and audio materials in one place.</p>
         </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
-        <h3>SKILL UP.</h3>
+        <h2>SKILL UP.</h2>
         <p>Learn Today, Lead Tomorrow.</p>
-        <p>&copy; 2026 SKILL UP. All Rights Reserved.</p>
+        <p>© 2026 SKILL UP. All Rights Reserved.</p>
     </footer>
+
+    <!-- Stop Video After 12 Seconds -->
+    <script>
+        const video = document.getElementById("eduVideo");
+
+        video.addEventListener("timeupdate", function () {
+            if (video.currentTime >= 12) {
+                video.pause();
+                video.currentTime = 0;
+            }
+        });
+    </script>
 
 </body>
 </html>
