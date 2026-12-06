@@ -1,3 +1,50 @@
+<?php
+require_once 'functions.php';
+require_once 'functions.php';
+
+$featuredCourses = [
+    [
+        "title" => "Python for Beginners",
+        "description" => "Learn Python programming from the basics.",
+        "image" => "https://img.youtube.com/vi/UrsmFxEIp5k/hqdefault.jpg",
+        "alt" => "Python course",
+        "link" => "https://www.youtube.com/watch?v=UrsmFxEIp5k&t=13445s",
+        "category" => [
+            "Topic" => "Programming",
+            "Level" => "Beginner",
+            "Length" => "6 weeks"
+        ]
+    ],
+    [
+        "title" => "Full Stack Development",
+        "description" => "Understand how modern websites are developed.",
+        "image" => "https://img.youtube.com/vi/HVjjoMvutj4/hqdefault.jpg",
+        "alt" => "Web development course",
+        "link" => "https://www.youtube.com/watch?v=HVjjoMvutj4",
+        "category" => [
+            "Topic" => "Web Development",
+            "Level" => "Intermediate",
+            "Length" => "8 weeks"
+        ]
+    ],
+    [
+        "title" => "Java Programming",
+        "description" => "Build your programming foundation with Java.",
+        "image" => "https://img.youtube.com/vi/UmnCZ7-9yDY/hqdefault.jpg",
+        "alt" => "Java course",
+        "link" => "https://www.youtube.com/watch?v=UmnCZ7-9yDY&t=444s",
+        "category" => [
+            "Topic" => "Programming",
+            "Level" => "Beginner",
+            "Length" => "5 weeks"
+        ]
+    ]
+];
+
+$beginnerCourses = getCoursesByLevel($featuredCourses, "Beginner");
+$courseSummaries = getCourseSummaries($featuredCourses);
+$totalWeeks = getTotalWeeks($featuredCourses);
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,50 +84,66 @@
 
         <!-- Courses Section -->
         <section class="section" id="courses">
-            <div class="heading">
-                <p class="tag">START LEARNING</p>
-                <h2>Explore Our Courses</h2>
-                <p>Choose a course and start developing new skills.</p>
-            </div>
+            <?php
+            $courseGroups = [
+                [
+                    "tag" => "START LEARNING",
+                    "title" => "Explore Our Courses",
+                    "subtitle" => "Choose a course and start developing new skills.",
+                    "courses" => $featuredCourses,
+                    "isSubsection" => false
+                ],
+                [
+                    "tag" => "BEGINNER LEVEL",
+                    "title" => "Beginner Courses",
+                    "subtitle" => "Courses designed for learners starting from the basics.",
+                    "courses" => $beginnerCourses,
+                    "isSubsection" => true
+                ]
+            ];
+            ?>
 
-            <div class="course-container">
+            <?php foreach ($courseGroups as $group): ?>
+                <div class="heading<?= $group["isSubsection"] ? " subsection-heading" : "" ?>">
+                    <p class="tag"><?= htmlspecialchars($group["tag"]) ?></p>
+                    <?php if ($group["isSubsection"]): ?>
+                        <h3><?= htmlspecialchars($group["title"]) ?></h3>
+                    <?php else: ?>
+                        <h2><?= htmlspecialchars($group["title"]) ?></h2>
+                    <?php endif; ?>
+                    <p><?= htmlspecialchars($group["subtitle"]) ?></p>
+                </div>
 
-                <article class="course-card">
-                    <a href="https://www.youtube.com/watch?v=UrsmFxEIp5k&t=13445s" target="_blank">
-                        <img src="https://img.youtube.com/vi/UrsmFxEIp5k/hqdefault.jpg" alt="Python course">
-                    </a>
-                    <div class="course-info">
-                        <span class="category">Programming</span>
-                        <h3>Python for Beginners</h3>
-                        <p>Learn Python programming from the basics.</p>
-                        <a class="course-link" href="https://www.youtube.com/watch?v=UrsmFxEIp5k&t=13445s" target="_blank">Start Learning →</a>
-                    </div>
-                </article>
+                <div class="course-container">
+                    <?php foreach ($group["courses"] as $course): ?>
+                        <article class="course-card">
+                            <a href="<?= htmlspecialchars($course["link"]) ?>" target="_blank">
+                                <img src="<?= htmlspecialchars($course["image"]) ?>" alt="<?= htmlspecialchars($course["alt"]) ?>">
+                            </a>
+                            <div class="course-info">
+                                <span class="category">
+                                    <?= htmlspecialchars($course["category"]["Topic"]) ?> ·
+                                    <?= htmlspecialchars($course["category"]["Level"]) ?> ·
+                                    <?= htmlspecialchars($course["category"]["Length"]) ?>
+                                </span>
+                                <h3><?= htmlspecialchars($course["title"]) ?></h3>
+                                <p><?= htmlspecialchars($course["description"]) ?></p>
+                                <a class="course-link" href="<?= htmlspecialchars($course["link"]) ?>" target="_blank">Start Learning →</a>
+                            </div>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
+            <?php endforeach; ?>
 
-                <article class="course-card">
-                    <a href="https://www.youtube.com/watch?v=HVjjoMvutj4" target="_blank">
-                        <img src="https://img.youtube.com/vi/HVjjoMvutj4/hqdefault.jpg" alt="Web development course">
-                    </a>
-                    <div class="course-info">
-                        <span class="category">Web Development</span>
-                        <h3>Full Stack Development</h3>
-                        <p>Understand how modern websites are developed.</p>
-                        <a class="course-link" href="https://www.youtube.com/watch?v=HVjjoMvutj4" target="_blank">Start Learning →</a>
-                    </div>
-                </article>
-
-                <article class="course-card">
-                    <a href="https://www.youtube.com/watch?v=UmnCZ7-9yDY&t=444s" target="_blank">
-                        <img src="https://img.youtube.com/vi/UmnCZ7-9yDY/hqdefault.jpg" alt="Java course">
-                    </a>
-                    <div class="course-info">
-                        <span class="category">Programming</span>
-                        <h3>Java Programming</h3>
-                        <p>Build your programming foundation with Java.</p>
-                        <a class="course-link" href="https://www.youtube.com/watch?v=UmnCZ7-9yDY&t=444s" target="_blank">Start Learning →</a>
-                    </div>
-                </article>
-
+            <div class="course-summary-box">
+                <p class="tag">QUICK OVERVIEW</p>
+                <h3>Course at a Glance</h3>
+                <ul class="course-summary-list">
+                    <?php foreach ($courseSummaries as $summary): ?>
+                        <li><?= htmlspecialchars($summary) ?></li>
+                    <?php endforeach; ?>
+                </ul>
+                <p class="total-study-time">Total study time: <?= htmlspecialchars(formatDuration($totalWeeks)) ?></p>
             </div>
         </section>
 
