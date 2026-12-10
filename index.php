@@ -1,6 +1,6 @@
 <?php
 require_once 'functions.php';
-require_once 'functions.php';
+
 
 $featuredCourses = [
     [
@@ -190,7 +190,7 @@ $totalWeeks = getTotalWeeks($featuredCourses);
         <!-- Featured Section -->
         <section class="featured section">
             <figure>
-                <img src="image2.jpeg" alt="Learning and educational materials">
+                <img src="image2.jpg" alt="Learning and educational materials">
                 <figcaption>Practice makes learning better.</figcaption>
             </figure>
 
