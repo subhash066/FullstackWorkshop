@@ -77,8 +77,8 @@ header {
 .hero-text p { color: #a8b5c9; margin-bottom: 20px; }
 
 .hero img {
-    width: 35%;
-    height: 550px;
+    width: 40%;
+    height: 490px;
     border-radius: 15px;
     border: 2px solid #1d4ed8;
     box-shadow: 0 0 25px #0284c755;
@@ -178,7 +178,7 @@ header {
 
 .featured figure, .featured div { flex: 1; }
 
-.featured img { width: 100%; border-radius: 12px; }
+.featured img { width: 100%; height: 480px; border-radius: 12px; }
 
 .featured figcaption { color: #94a3b8; font-size: 13px; }
 
